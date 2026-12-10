@@ -28,7 +28,7 @@ const MVSection: React.FC<Props> = ({ className }) => {
     return (
         <section
             className={twMerge(
-                'grid w-full grid-cols-1 items-stretch gap-8 bg-primary',
+                'grid w-full grid-cols-1 items-stretch gap-8 bg-navy',
                 'lg:grid-cols-[3fr_2fr] lg:gap-12',
                 className
             )}
@@ -54,7 +54,7 @@ const MVSection: React.FC<Props> = ({ className }) => {
             </div>
 
             {/* 🖼️ MISSION AND VISION IMAGE */}
-            <div className="flex min-h-[320px] items-center justify-center bg-primary p-8 md:p-12 lg:min-h-[450px]">
+            <div className="flex min-h-[320px] items-center justify-center bg-navy p-8 md:p-12 lg:min-h-[450px]">
                 <img
                     src={missionVisionImage}
                     alt="Scales of justice representing the firm's legal values"

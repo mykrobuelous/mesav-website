@@ -3,6 +3,9 @@ import { useState } from 'react';
 import { NavLink } from 'react-router';
 import { twMerge } from 'tailwind-merge';
 
+// 🖼️ ASSETS IMPORT
+import logoImage from '../assets/logo.png';
+
 /* ===================================================================== */
 /* 🧩 NAVIGATION - Top navigation bar linking all pages */
 
@@ -32,7 +35,7 @@ const Navigation: React.FC<Props> = ({ className }) => {
             {/* 🖼️ BRAND LOGO */}
             <NavLink to="/">
                 <img
-                    src="/images/logo.png"
+                    src={logoImage}
                     alt="Company Logo"
                     className="h-17.5 w-auto object-contain"
                 />

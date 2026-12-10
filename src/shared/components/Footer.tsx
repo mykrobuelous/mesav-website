@@ -2,6 +2,9 @@
 import { NavLink } from 'react-router';
 import { twMerge } from 'tailwind-merge';
 
+// 🖼️ ASSETS IMPORT
+import logoImage from '../assets/logo.png';
+
 // 📇 DATA IMPORT
 import { CONTACT_INFO } from '../data/contactInfo';
 
@@ -27,10 +30,10 @@ const Footer: React.FC<Props> = ({ className }) => {
             <div className="flex justify-center">
                 <NavLink to="/">
                     <img
-                        src="/images/footer-logo.png"
+                        src={logoImage}
                         alt="MESAV Law Firm"
                         loading="lazy"
-                        className="h-auto w-full max-w-[500px] object-contain"
+                        className="size-28 object-contain"
                     />
                 </NavLink>
             </div>

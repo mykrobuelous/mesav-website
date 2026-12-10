@@ -28,7 +28,7 @@ const MVSection: React.FC<Props> = ({ className }) => {
     return (
         <section
             className={twMerge(
-                'flex w-full flex-col gap-8 bg-primary px-4 py-12',
+                'flex w-full flex-col gap-8 bg-navy px-4 py-12',
                 'md:px-8 lg:px-12',
                 className
             )}

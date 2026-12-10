@@ -37,7 +37,7 @@ const TestimonySection: React.FC<Props> = ({ className }) => {
     return (
         <section
             className={twMerge(
-                'flex w-full flex-col gap-10 bg-primary px-6 py-16',
+                'flex w-full flex-col gap-10 bg-navy px-6 py-16',
                 'md:px-10 lg:px-16 lg:py-20',
                 className
             )}

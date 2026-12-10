@@ -22,7 +22,7 @@ const AboutSection: React.FC<Props> = ({ className }) => {
             )}
         >
             {/* 🖼️ ABOUT IMAGE */}
-            <div className="flex min-h-80 items-center justify-center bg-primary p-8 md:p-12 lg:min-h-112.5">
+            <div className="flex min-h-80 items-center justify-center bg-navy p-8 md:p-12 lg:min-h-112.5">
                 <img
                     src={aboutOfficeImage}
                     alt="MESAV Law Firm Office"
@@ -39,7 +39,7 @@ const AboutSection: React.FC<Props> = ({ className }) => {
                         About Us
                     </span>
 
-                    <h2 className="text-3xl font-bold tracking-tight text-primary md:text-4xl lg:text-5xl">
+                    <h2 className="text-3xl font-bold tracking-tight text-navy md:text-4xl lg:text-5xl">
                         Trusted Counsel, Personal Commitment
                     </h2>
 
@@ -66,7 +66,7 @@ const AboutSection: React.FC<Props> = ({ className }) => {
                 {/* 🔗 LEARN MORE BUTTON */}
                 <NavLink
                     to="/about"
-                    className="w-fit border border-primary bg-primary px-9 py-3 text-sm font-semibold text-white uppercase transition-colors duration-300 hover:border-[#B39565] hover:bg-[#B39565] hover:text-primary"
+                    className="w-fit border border-navy bg-navy px-9 py-3 text-sm font-semibold text-white uppercase transition-colors duration-300 hover:border-[#B39565] hover:bg-[#B39565] hover:text-navy"
                 >
                     Learn More
                 </NavLink>

@@ -13,9 +13,9 @@ const VARIANT_STYLES = {
     light: {
         card: 'border-[#B39565]/40 bg-white hover:border-[#B39565] hover:shadow-lg',
         date: 'text-black/50',
-        title: 'text-primary',
+        title: 'text-navy',
         description: 'text-black/70',
-        link: 'text-primary',
+        link: 'text-navy',
     },
     dark: {
         card: 'border-[#B39565]/70 bg-white/3 hover:-translate-y-1 hover:border-[#B39565] hover:bg-white/7 hover:shadow-lg',
@@ -51,7 +51,7 @@ const BlogCard: React.FC<Props> = ({ post, variant = 'light', className }) => {
                 to={postUrl}
                 tabIndex={-1}
                 aria-hidden="true"
-                className="relative min-h-60 overflow-hidden bg-primary lg:min-h-75"
+                className="relative min-h-60 overflow-hidden bg-navy lg:min-h-75"
             >
                 <img
                     src={image}
@@ -60,7 +60,7 @@ const BlogCard: React.FC<Props> = ({ post, variant = 'light', className }) => {
                     className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
 
-                <div className="absolute inset-0 bg-primary/10" />
+                <div className="absolute inset-0 bg-navy/10" />
             </NavLink>
 
             {/* 📝 BLOG CONTENT */}
