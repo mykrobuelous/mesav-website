@@ -20,6 +20,14 @@
 }
 
 @layer base {
+    /* Mobile Scale - shrinks all rem-based text and spacing on small screens */
+    html {
+        font-size: 87.5%;
+
+        @media (width >= 48rem) {
+            font-size: 100%;
+        }
+    }
     /* Font Family */
     * {
         font-family: 'Inter', sans-serif;

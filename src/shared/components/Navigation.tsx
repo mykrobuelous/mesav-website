@@ -34,11 +34,7 @@ const Navigation: React.FC<Props> = ({ className }) => {
         >
             {/* 🖼️ BRAND LOGO */}
             <NavLink to="/">
-                <img
-                    src={logoImage}
-                    alt="Company Logo"
-                    className="h-17.5 w-auto object-contain"
-                />
+                <img src={logoImage} alt="Company Logo" className="h-17.5 w-auto object-contain" />
             </NavLink>
 
             {/* 🧭 NAVIGATION LINKS */}
@@ -51,7 +47,7 @@ const Navigation: React.FC<Props> = ({ className }) => {
                             end={to === '/'}
                             className={({ isActive }) =>
                                 twMerge(
-                                    'inline-block text-[15px] font-semibold tracking-wide uppercase motion-safe:hover:-translate-y-0.5',
+                                    'inline-block text-[0.9375rem] font-semibold tracking-wide uppercase motion-safe:hover:-translate-y-0.5',
                                     'transition duration-300',
                                     'hover:text-[#B39565]',
                                     isActive ? 'text-[#B39565]' : 'text-[#F1F5F9]'
@@ -101,7 +97,7 @@ const Navigation: React.FC<Props> = ({ className }) => {
                             onClick={() => setIsMenuOpen(false)}
                             className={({ isActive }) =>
                                 twMerge(
-                                    'inline-block text-[15px] font-semibold tracking-wide uppercase motion-safe:hover:-translate-y-0.5',
+                                    'inline-block text-[0.9375rem] font-semibold tracking-wide uppercase motion-safe:hover:-translate-y-0.5',
                                     'transition duration-300 hover:text-[#B39565]',
                                     isActive ? 'text-[#B39565]' : 'text-[#F1F5F9]'
                                 )

@@ -76,7 +76,7 @@ const TestimonySection: React.FC<Props> = ({ className }) => {
                         <Quote
                             aria-hidden="true"
                             strokeWidth={1.5}
-                            className="size-10 rotate-180 text-[#B39565] transition-transform duration-300 group-hover:scale-110"
+                            className="size-6 rotate-180 text-[#B39565] transition-transform duration-300 group-hover:scale-110 md:size-10"
                         />
 
                         {/* 📝 CLIENT TESTIMONY */}

@@ -102,7 +102,7 @@ const PracticeAreasSection: React.FC<Props> = ({ className }) => {
                 {PRACTICE_AREAS.map(({ title, icon: Icon, description }) => (
                     <article
                         key={title}
-                        className="group flex min-h-[240px] flex-col items-center gap-4 rounded-lg border border-[#B39565]/70 bg-white/[0.03] p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:border-[#B39565] hover:bg-white/[0.07] hover:shadow-lg"
+                        className="group flex min-h-60 flex-col items-center gap-4 rounded-lg border border-[#B39565]/70 bg-white/[0.03] p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:border-[#B39565] hover:bg-white/[0.07] hover:shadow-lg"
                     >
                         {/* ⚖️ PRACTICE AREA ICON */}
                         <Icon

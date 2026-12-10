@@ -15,7 +15,7 @@ const HeroSection: React.FC<Props> = ({ className }) => {
     return (
         <section
             className={twMerge(
-                'relative isolate flex h-[calc(100svh-93px)] w-full items-end overflow-hidden rounded-lg',
+                'relative isolate flex h-[calc(100svh-5.8125rem)] w-full items-end overflow-hidden rounded-lg',
                 className
             )}
         >

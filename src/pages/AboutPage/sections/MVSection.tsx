@@ -54,7 +54,7 @@ const MVSection: React.FC<Props> = ({ className }) => {
             </div>
 
             {/* 🖼️ MISSION AND VISION IMAGE */}
-            <div className="flex min-h-[320px] items-center justify-center bg-navy p-8 md:p-12 lg:min-h-[450px]">
+            <div className="flex min-h-80 items-center justify-center bg-navy p-8 md:p-12 lg:min-h-112.5">
                 <img
                     src={missionVisionImage}
                     alt="Scales of justice representing the firm's legal values"
