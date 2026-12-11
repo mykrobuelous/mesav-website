@@ -4,21 +4,21 @@ import { NavLink } from 'react-router';
 import { twMerge } from 'tailwind-merge';
 
 // 📰 DATA IMPORT
-import type { BlogPost } from '../data/blogPosts';
+import type { BlogPost } from '../../data/blogData';
 
 /* ===================================================================== */
 /* 🧩 BLOG CARD - Preview card linking to a single blog article */
 
 const VARIANT_STYLES = {
     light: {
-        card: 'border-[#B39565]/40 bg-white hover:border-[#B39565] hover:shadow-lg',
-        date: 'text-black/50',
+        card: 'border-gold/40 bg-white hover:border-gold hover:shadow-lg',
+        date: 'text-charcoal/50',
         title: 'text-navy',
-        description: 'text-black/70',
+        description: 'text-charcoal/70',
         link: 'text-navy',
     },
     dark: {
-        card: 'border-[#B39565]/70 bg-white/3 hover:-translate-y-1 hover:border-[#B39565] hover:bg-white/7 hover:shadow-lg',
+        card: 'border-gold/70 bg-white/3 hover:-translate-y-1 hover:border-gold hover:bg-white/7 hover:shadow-lg',
         date: 'text-white/50',
         title: 'text-white',
         description: 'text-white/75',
@@ -66,8 +66,8 @@ const BlogCard: React.FC<Props> = ({ post, variant = 'light', className }) => {
             {/* 📝 BLOG CONTENT */}
             <div className="flex flex-col justify-center gap-5 p-6 md:p-8">
                 {/* 📅 BLOG METADATA */}
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#B39565]/50 pb-3">
-                    <span className="text-xs font-semibold tracking-[0.15em] text-[#B39565] uppercase">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gold/50 pb-3">
+                    <span className="text-xs font-semibold tracking-[0.15em] text-gold uppercase">
                         {category}
                     </span>
 
@@ -79,7 +79,7 @@ const BlogCard: React.FC<Props> = ({ post, variant = 'light', className }) => {
                     <h3
                         className={twMerge(
                             'text-2xl leading-tight font-bold tracking-tight md:text-3xl',
-                            'transition-colors duration-300 hover:text-[#B39565]',
+                            'transition-colors duration-300 hover:text-gold',
                             styles.title
                         )}
                     >
@@ -103,14 +103,14 @@ const BlogCard: React.FC<Props> = ({ post, variant = 'light', className }) => {
                     aria-label={`Read more about ${title}`}
                     className={twMerge(
                         'flex w-fit items-center gap-2 text-sm font-semibold uppercase',
-                        'transition-colors duration-300 hover:text-[#B39565]',
+                        'transition-colors duration-300 hover:text-gold',
                         styles.link
                     )}
                 >
                     Read More
                     <ArrowUpRight
                         aria-hidden="true"
-                        className="size-4 text-[#B39565] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                        className="size-4 text-gold transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
                     />
                 </NavLink>
             </div>

@@ -7,28 +7,16 @@ import { twMerge } from 'tailwind-merge';
 import FacebookIcon from '../../../shared/components/icons/FacebookIcon';
 
 // 📇 DATA IMPORT
-import { CONTACT_INFO, FACEBOOK_PAGE } from '../../../shared/data/contactInfo';
+import { CONTACT_INFO, FACEBOOK_PAGE, SUBJECT_OPTIONS } from '../../../data/contactData';
 
 /* ===================================================================== */
 /* 🧩 CONTACT SECTION - Inquiry form and firm contact details */
-
-const SUBJECT_OPTIONS = [
-    'General Inquiry',
-    'Administrative Law',
-    'Litigation',
-    'Corporate Law',
-    'Family Law',
-    'Real Estate Law',
-    'Contract Law',
-    'Criminal Law',
-    'Labor & Employment Law',
-];
 
 const LABEL_STYLES = 'text-sm font-medium text-white/80';
 const FIELD_STYLES = twMerge(
     'w-full rounded-md border border-white/20 bg-white/5 px-4 py-3 text-base text-white',
     'placeholder:text-white/40 transition-colors duration-300',
-    'focus:border-[#B39565] focus:bg-white/10 focus:outline-none'
+    'focus:border-gold focus:bg-white/10 focus:outline-none'
 );
 
 interface Props {
@@ -54,7 +42,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
         >
             {/* 🏷️ SECTION HEADER */}
             <div className="flex flex-col items-center gap-5 text-center">
-                <span className="text-sm font-semibold tracking-[0.25em] text-[#B39565] uppercase">
+                <span className="text-sm font-semibold tracking-[0.25em] text-gold uppercase">
                     Contact Us
                 </span>
 
@@ -62,7 +50,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
                     Let&apos;s Discuss Your Legal Needs
                 </h1>
 
-                <div className="h-px w-full bg-[#B39565]" />
+                <div className="h-px w-full bg-gold" />
 
                 <p className="max-w-3xl text-base leading-relaxed text-white/80 md:text-lg">
                     Have a question or need legal assistance? Send us a message and our team will
@@ -73,7 +61,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
             {/* 🗂️ CONTACT CONTENT */}
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-[3fr_2fr] lg:gap-12">
                 {/* 📝 CONTACT FORM */}
-                <div className="rounded-xl border border-[#B39565]/70 bg-white/3 p-6 md:p-10">
+                <div className="rounded-xl border border-gold/70 bg-white/3 p-6 md:p-10">
                     {isSubmitted ? (
                         <div
                             role="status"
@@ -82,7 +70,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
                             <CircleCheck
                                 aria-hidden="true"
                                 strokeWidth={1.5}
-                                className="size-16 text-[#B39565]"
+                                className="size-16 text-gold"
                             />
                             <h2 className="text-2xl font-semibold text-white md:text-3xl">
                                 Thank You for Reaching Out
@@ -94,7 +82,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
                             <button
                                 type="button"
                                 onClick={() => setIsSubmitted(false)}
-                                className="text-sm font-semibold text-[#B39565] uppercase underline-offset-4 hover:underline"
+                                className="text-sm font-semibold text-gold uppercase underline-offset-4 hover:underline"
                             >
                                 Send Another Message
                             </button>
@@ -109,7 +97,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
                             <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                                 <label className="flex flex-col gap-2">
                                     <span className={LABEL_STYLES}>
-                                        Full Name <span className="text-[#B39565]">*</span>
+                                        Full Name <span className="text-gold">*</span>
                                     </span>
                                     <input
                                         type="text"
@@ -123,7 +111,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
 
                                 <label className="flex flex-col gap-2">
                                     <span className={LABEL_STYLES}>
-                                        Email Address <span className="text-[#B39565]">*</span>
+                                        Email Address <span className="text-gold">*</span>
                                     </span>
                                     <input
                                         type="email"
@@ -151,13 +139,16 @@ const ContactSection: React.FC<Props> = ({ className }) => {
 
                                 <label className="flex flex-col gap-2">
                                     <span className={LABEL_STYLES}>
-                                        Subject <span className="text-[#B39565]">*</span>
+                                        Subject <span className="text-gold">*</span>
                                     </span>
                                     <select
                                         name="subject"
                                         required
                                         defaultValue=""
-                                        className={twMerge(FIELD_STYLES, '[&>option]:text-black')}
+                                        className={twMerge(
+                                            FIELD_STYLES,
+                                            '[&>option]:text-charcoal'
+                                        )}
                                     >
                                         <option value="" disabled>
                                             Select a subject
@@ -174,7 +165,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
                             {/* 💬 MESSAGE */}
                             <label className="flex flex-col gap-2">
                                 <span className={LABEL_STYLES}>
-                                    Message <span className="text-[#B39565]">*</span>
+                                    Message <span className="text-gold">*</span>
                                 </span>
                                 <textarea
                                     name="message"
@@ -188,7 +179,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
                             {/* 🚀 SUBMIT BUTTON */}
                             <button
                                 type="submit"
-                                className="flex w-fit items-center gap-3 border border-[#B39565] bg-[#B39565] px-10 py-4 text-sm font-semibold tracking-wider text-navy uppercase transition-colors duration-300 hover:bg-transparent hover:text-[#B39565]"
+                                className="flex w-fit items-center gap-3 border border-gold bg-gold px-10 py-4 text-sm font-semibold tracking-wider text-navy uppercase transition-colors duration-300 hover:bg-transparent hover:text-gold"
                             >
                                 Send Message
                                 <Send aria-hidden="true" className="size-4" />
@@ -202,13 +193,13 @@ const ContactSection: React.FC<Props> = ({ className }) => {
                     {CONTACT_INFO.map(({ icon: Icon, label, value, href }) => (
                         <div
                             key={label}
-                            className="flex items-start gap-4 rounded-xl border border-[#B39565]/70 bg-white/3 p-6"
+                            className="flex items-start gap-4 rounded-xl border border-gold/70 bg-white/3 p-6"
                         >
-                            <div className="flex size-12 shrink-0 items-center justify-center rounded-lg border border-[#B39565]/40 bg-[#B39565]/10">
+                            <div className="flex size-12 shrink-0 items-center justify-center rounded-lg border border-gold/40 bg-gold/10">
                                 <Icon
                                     aria-hidden="true"
                                     strokeWidth={1.5}
-                                    className="size-6 text-[#B39565]"
+                                    className="size-6 text-gold"
                                 />
                             </div>
 
@@ -217,7 +208,7 @@ const ContactSection: React.FC<Props> = ({ className }) => {
                                 {href ? (
                                     <a
                                         href={href}
-                                        className="text-lg font-semibold text-white transition-colors duration-300 hover:text-[#B39565]"
+                                        className="text-lg font-semibold text-white transition-colors duration-300 hover:text-gold"
                                     >
                                         {value}
                                     </a>
@@ -233,15 +224,15 @@ const ContactSection: React.FC<Props> = ({ className }) => {
                         href={FACEBOOK_PAGE.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group flex items-center gap-4 rounded-xl border border-[#B39565]/70 bg-white/3 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#B39565] hover:bg-white/7"
+                        className="group flex items-center gap-4 rounded-xl border border-gold/70 bg-white/3 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:bg-white/7"
                     >
-                        <div className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-[#1877F2]">
+                        <div className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-facebook">
                             <FacebookIcon className="size-7 text-white" />
                         </div>
 
                         <div className="flex flex-col gap-1">
                             <span className="text-sm text-white/60">Follow us on Facebook</span>
-                            <span className="text-lg font-semibold text-white transition-colors duration-300 group-hover:text-[#B39565]">
+                            <span className="text-lg font-semibold text-white transition-colors duration-300 group-hover:text-gold">
                                 {FACEBOOK_PAGE.label}
                             </span>
                         </div>

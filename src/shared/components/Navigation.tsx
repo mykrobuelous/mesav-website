@@ -6,16 +6,11 @@ import { twMerge } from 'tailwind-merge';
 // 🖼️ ASSETS IMPORT
 import logoImage from '../assets/logo.png';
 
+// 📇 DATA IMPORT
+import { NAV_LINKS } from '../../data/navigationData';
+
 /* ===================================================================== */
 /* 🧩 NAVIGATION - Top navigation bar linking all pages */
-
-const NAV_LINKS = [
-    { to: '/', label: 'Home' },
-    { to: '/about', label: 'About' },
-    { to: '/practice-areas', label: 'Practice Areas' },
-    { to: '/blog', label: 'Blog' },
-    { to: '/contact', label: 'Contact' },
-];
 
 interface Props {
     className?: string;
@@ -49,8 +44,8 @@ const Navigation: React.FC<Props> = ({ className }) => {
                                 twMerge(
                                     'inline-block text-[0.9375rem] font-semibold tracking-wide uppercase motion-safe:hover:-translate-y-0.5',
                                     'transition duration-300',
-                                    'hover:text-[#B39565]',
-                                    isActive ? 'text-[#B39565]' : 'text-[#F1F5F9]'
+                                    'hover:text-gold',
+                                    isActive ? 'text-gold' : 'text-ivory'
                                 )
                             }
                         >
@@ -65,7 +60,7 @@ const Navigation: React.FC<Props> = ({ className }) => {
                     aria-label="Toggle navigation menu"
                     aria-expanded={isMenuOpen}
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
-                    className="text-[#F1F5F9] transition-colors duration-300 hover:text-[#B39565]"
+                    className="text-ivory transition-colors duration-300 hover:text-gold"
                 >
                     <svg
                         width="30"
@@ -98,8 +93,8 @@ const Navigation: React.FC<Props> = ({ className }) => {
                             className={({ isActive }) =>
                                 twMerge(
                                     'inline-block text-[0.9375rem] font-semibold tracking-wide uppercase motion-safe:hover:-translate-y-0.5',
-                                    'transition duration-300 hover:text-[#B39565]',
-                                    isActive ? 'text-[#B39565]' : 'text-[#F1F5F9]'
+                                    'transition duration-300 hover:text-gold',
+                                    isActive ? 'text-gold' : 'text-ivory'
                                 )
                             }
                         >

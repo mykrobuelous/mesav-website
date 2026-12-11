@@ -6,7 +6,7 @@ import { twMerge } from 'tailwind-merge';
 import logoImage from '../assets/logo.png';
 
 // 📇 DATA IMPORT
-import { CONTACT_INFO } from '../data/contactInfo';
+import { CONTACT_INFO } from '../../data/contactData';
 
 /* ===================================================================== */
 /* 🧩 FOOTER - Law firm information and contact details */
@@ -39,13 +39,13 @@ const Footer: React.FC<Props> = ({ className }) => {
             </div>
 
             {/* ➖ SECTION DIVIDER */}
-            <div className="h-px w-full bg-[#B39565]/30" />
+            <div className="h-px w-full bg-gold/30" />
 
             {/* 🗂️ FOOTER CONTENT */}
             <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:gap-24">
                 {/* 🏛️ LAW FIRM INFORMATION */}
                 <div className="flex flex-col gap-5">
-                    <h2 className="text-lg font-semibold tracking-wider text-[#B39565] uppercase">
+                    <h2 className="text-lg font-semibold tracking-wider text-gold uppercase">
                         MESAV Law Firm
                     </h2>
 
@@ -63,7 +63,7 @@ const Footer: React.FC<Props> = ({ className }) => {
 
                 {/* 📞 CONTACT INFORMATION */}
                 <div className="flex flex-col gap-5">
-                    <h2 className="text-lg font-semibold tracking-wider text-[#B39565] uppercase">
+                    <h2 className="text-lg font-semibold tracking-wider text-gold uppercase">
                         Contact Information
                     </h2>
 
@@ -71,11 +71,11 @@ const Footer: React.FC<Props> = ({ className }) => {
                         {CONTACT_INFO.map(({ icon: Icon, label, value, href }) => (
                             <div key={label} className="flex items-start gap-4">
                                 {/* 📍 CONTACT ICON */}
-                                <div className="flex size-11 shrink-0 items-center justify-center rounded-lg border border-[#B39565]/30 bg-[#B39565]/10">
+                                <div className="flex size-11 shrink-0 items-center justify-center rounded-lg border border-gold/30 bg-gold/10">
                                     <Icon
                                         aria-hidden="true"
                                         strokeWidth={1.5}
-                                        className="size-5 text-[#B39565]"
+                                        className="size-5 text-gold"
                                     />
                                 </div>
 
@@ -86,7 +86,7 @@ const Footer: React.FC<Props> = ({ className }) => {
                                     {href ? (
                                         <a
                                             href={href}
-                                            className="text-base text-white/80 transition-colors duration-300 hover:text-[#B39565]"
+                                            className="text-base text-white/80 transition-colors duration-300 hover:text-gold"
                                         >
                                             {value}
                                         </a>
@@ -103,7 +103,7 @@ const Footer: React.FC<Props> = ({ className }) => {
             </div>
 
             {/* ©️ COPYRIGHT SECTION */}
-            <div className="flex flex-col items-center justify-between gap-4 border-t border-[#B39565]/30 py-6 md:flex-row">
+            <div className="flex flex-col items-center justify-between gap-4 border-t border-gold/30 py-6 md:flex-row">
                 <p className="text-center text-sm text-white/50">
                     &copy; {CURRENT_YEAR} MESAV Law Firm. All Rights Reserved.
                 </p>
@@ -111,14 +111,14 @@ const Footer: React.FC<Props> = ({ className }) => {
                 <div className="flex flex-wrap justify-center gap-6">
                     <NavLink
                         to="/privacy-policy"
-                        className="text-sm text-white/50 transition-colors duration-300 hover:text-[#B39565]"
+                        className="text-sm text-white/50 transition-colors duration-300 hover:text-gold"
                     >
                         Privacy Policy
                     </NavLink>
 
                     <NavLink
                         to="/terms-and-conditions"
-                        className="text-sm text-white/50 transition-colors duration-300 hover:text-[#B39565]"
+                        className="text-sm text-white/50 transition-colors duration-300 hover:text-gold"
                     >
                         Terms & Conditions
                     </NavLink>

@@ -26,7 +26,7 @@ React 19 + TypeScript 7 (`tsc` runs from local `node_modules`, see `.vscode/sett
 
 ## Styling
 
-- Theme tokens are defined in the `@theme` block in `src/index.css`: `background` (#09090b, dark), `primary-text`, and `*-hue` accent colors (`green-hue`, `blue-hue`, etc.). They are used as Tailwind classes such as `bg-background` and `text-blue-hue`. Note that `pink-hue` is actually violet and `purple-hue` is actually fuchsia.
+- Colors live only in the `@theme` color template in `src/index.css`: a **palette** (brand hex values: `royal-navy`, `midnight-navy`, `metallic-gold`, `antique-gold`, `champagne-gold`, `white`, `ivory`, `platinum`, `charcoal`, `facebook`) and **roles** that point at it with `var()` (`primary`, `primary-dark`, `navy`, `background`, `gold`, `gold-dark`, `gold-light`, `shadow`). Components use role or palette classes (`bg-navy`, `text-gold`, `text-charcoal/80`), never arbitrary hex values like `text-[#...]`.
 - Custom Tailwind v4 utilities in `src/shared/styles/utilStyles.css` (defined with `@utility`): `flex-center`, `box` (white border, for debugging layout), `box-center`, `view-screen`, `view-full`, `grow-item-1/2` (hover scale), `item-shadow`.
 - Base layer: Inter font everywhere, white text, scrollbars hidden globally, number-input spinners hidden.
 - IDs: use `generateID()` from `src/shared/utils/idUtils.ts`, which returns a branded `IDBrand` string (uuid v4) rather than a plain `string`. The same file exports a `DistributiveOmit` helper for union types.

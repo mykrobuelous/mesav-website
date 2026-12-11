@@ -33,13 +33,13 @@ const HeroSection: React.FC<Props> = ({ className }) => {
             {/* 📝 HERO CONTENT */}
             <div className="w-full px-6 py-8 md:px-10 md:py-12 lg:px-16 lg:py-14">
                 <div className="flex max-w-2xl flex-col gap-4">
-                    <h1 className="text-4xl leading-[1.05] font-bold tracking-tight text-navy md:text-6xl lg:text-7xl">
+                    <h1 className="text-4xl leading-[1.05] font-bold tracking-tight text-charcoal md:text-6xl lg:text-7xl">
                         Legal Excellence.
                         <br />
                         Trusted Counsel.
                     </h1>
 
-                    <p className="max-w-md text-sm leading-relaxed text-navy/80 md:text-base">
+                    <p className="max-w-md text-sm leading-relaxed text-charcoal/80 md:text-base">
                         Providing thoughtful legal guidance and strategic solutions to individuals,
                         businesses, and organizations.
                     </p>

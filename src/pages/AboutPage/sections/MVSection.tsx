@@ -4,21 +4,11 @@ import { twMerge } from 'tailwind-merge';
 // 🖼️ ASSETS IMPORT
 import missionVisionImage from '../../../shared/assets/mission-vision.png';
 
+// 📇 DATA IMPORT
+import { ABOUT_MV_CONTENT } from '../../../data/missionVisionData';
+
 /* ===================================================================== */
 /* 🧩 MV SECTION - Mission and vision of the law firm */
-
-const MV_CONTENT = [
-    {
-        title: 'Our Mission',
-        description:
-            'To provide comprehensive and effective legal services grounded in integrity, professionalism, and excellence. We are committed to protecting the rights and interests of our clients through personalized legal guidance, strategic solutions, and dedicated representation.',
-    },
-    {
-        title: 'Our Vision',
-        description:
-            'To become a trusted and distinguished law firm recognized for legal excellence, ethical practice, and unwavering commitment to justice. We aspire to build lasting relationships with our clients and contribute to the development of a fair and just society.',
-    },
-];
 
 interface Props {
     className?: string;
@@ -35,7 +25,7 @@ const MVSection: React.FC<Props> = ({ className }) => {
         >
             {/* 📝 MISSION AND VISION CONTENT */}
             <div className="flex flex-col justify-center gap-8 px-4 py-6 lg:pl-12">
-                {MV_CONTENT.map(({ title, description }) => (
+                {ABOUT_MV_CONTENT.map(({ title, description }) => (
                     <div key={title} className="flex flex-col gap-5">
                         {/* 🏷️ SECTION TITLE */}
                         <h2 className="text-3xl font-bold tracking-tight text-white uppercase md:text-4xl lg:text-5xl">
@@ -43,7 +33,7 @@ const MVSection: React.FC<Props> = ({ className }) => {
                         </h2>
 
                         {/* ➖ GOLD DIVIDER */}
-                        <div className="h-px w-full bg-[#B39565]" />
+                        <div className="h-px w-full bg-gold" />
 
                         {/* 📄 SECTION DESCRIPTION */}
                         <p className="text-justify text-base leading-relaxed text-white/80">
@@ -59,7 +49,7 @@ const MVSection: React.FC<Props> = ({ className }) => {
                     src={missionVisionImage}
                     alt="Scales of justice representing the firm's legal values"
                     loading="lazy"
-                    className="aspect-[3/2] w-full object-cover"
+                    className="aspect-3/2 w-full object-cover"
                 />
             </div>
         </section>

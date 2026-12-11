@@ -7,7 +7,7 @@ import { twMerge } from 'tailwind-merge';
 import BlogCard from '../../../shared/components/BlogCard';
 
 // 📰 DATA IMPORT
-import { BLOG_POSTS } from '../../../shared/data/blogPosts';
+import { BLOG_POSTS } from '../../../data/blogData';
 
 /* ===================================================================== */
 /* 🧩 BLOG SECTION - Latest legal insights, news, and updates */
@@ -29,7 +29,7 @@ const BlogSection: React.FC<Props> = ({ className }) => {
         >
             {/* 🏷️ SECTION HEADER */}
             <div className="flex flex-col items-center gap-5 text-center">
-                <span className="text-sm font-semibold tracking-[0.25em] text-[#B39565] uppercase">
+                <span className="text-sm font-semibold tracking-[0.25em] text-gold uppercase">
                     Blog
                 </span>
 
@@ -37,9 +37,9 @@ const BlogSection: React.FC<Props> = ({ className }) => {
                     News & Updates
                 </h2>
 
-                <div className="h-px w-full bg-[#B39565]" />
+                <div className="h-px w-full bg-gold" />
 
-                <p className="max-w-5xl text-base leading-relaxed text-black/80 md:text-lg">
+                <p className="max-w-5xl text-base leading-relaxed text-charcoal/80 md:text-lg">
                     Stay informed with our latest legal insights, articles, developments, and
                     updates. Discover perspectives on legal matters that affect individuals,
                     businesses, and communities.
@@ -57,7 +57,7 @@ const BlogSection: React.FC<Props> = ({ className }) => {
             <div className="flex justify-center">
                 <NavLink
                     to="/blog"
-                    className="flex items-center gap-3 border border-navy bg-navy px-10 py-4 text-sm font-semibold tracking-wider text-white uppercase transition-colors duration-300 hover:border-[#B39565] hover:bg-[#B39565] hover:text-navy"
+                    className="flex items-center gap-3 border border-navy bg-navy px-10 py-4 text-sm font-semibold tracking-wider text-white uppercase transition-colors duration-300 hover:border-gold hover:bg-gold hover:text-navy"
                 >
                     View All Articles
                     <ArrowUpRight aria-hidden="true" className="size-4" />

@@ -1,6 +1,9 @@
 // 📦 LIBRARIES IMPORT
 import { Mail, MapPin, Phone } from 'lucide-react';
 
+// 📇 DATA IMPORT
+import { PRACTICE_AREAS } from './practiceAreaData';
+
 /* ===================================================================== */
 /* 📇 CONTACT INFO - Firm contact details shared by the footer and contact page */
 
@@ -29,3 +32,6 @@ export const FACEBOOK_PAGE = {
     label: 'MESAV Law Firm',
     url: 'https://www.facebook.com/',
 };
+
+// ✉️ Subject options for the contact form
+export const SUBJECT_OPTIONS = ['General Inquiry', ...PRACTICE_AREAS.map(({ title }) => title)];

@@ -2,21 +2,35 @@
 @import 'tailwindcss';
 @import './shared/styles/utilStyles.css';
 
+/* ===================================================================== */
+/* 🎨 COLOR TEMPLATE - Change a hex value in the palette to recolor the whole site */
+
 @theme {
-    --color-primary: #22447d;
-    --color-primary-dark: #152c52;
-    --color-navy: #101424;
-    --color-background: #09090b;
-    --color-primary-text: #ffffff;
-    --color-gray-hue: #3f3f46;
-    --color-green-hue: #34d399;
-    --color-blue-hue: #38bdf8;
-    --color-pink-hue: #a78bfa;
-    --color-orange-hue: #f97316;
-    --color-purple-hue: #e879f9;
-    --color-rose-hue: #fb7185;
-    --color-red-hue: #f43f5e;
-    --color-yellow-hue: #fbbf24;
+    /* 🎨 PALETTE - Brand colors (the only place hex values live) */
+    /* Primary */
+    --color-royal-navy: #092f6e;
+    --color-metallic-gold: #cfb567;
+    /* Secondary */
+    --color-midnight-navy: #061d45;
+    --color-antique-gold: #b79445;
+    --color-champagne-gold: #e2cf93;
+    /* Neutral */
+    --color-white: #ffffff;
+    --color-ivory: #f8f5ed;
+    --color-platinum: #e5e7eb;
+    --color-charcoal: #252525;
+    /* External brands */
+    --color-facebook: #1877f2;
+
+    /* 🧭 ROLES - What each color is used for (use these in components) */
+    --color-primary: var(--color-royal-navy); /* buttons, accent text */
+    --color-primary-dark: var(--color-midnight-navy); /* nav bar, footer, gradients */
+    --color-navy: var(--color-royal-navy); /* dark section backgrounds, headings on light */
+    --color-background: var(--color-royal-navy); /* page background */
+    --color-gold: var(--color-metallic-gold); /* eyebrows, dividers, icons, borders */
+    --color-gold-dark: var(--color-antique-gold); /* darker gold accents */
+    --color-gold-light: var(--color-champagne-gold); /* lighter gold accents */
+    --color-shadow: rgb(0 0 0 / 0.24); /* item-shadow utility */
 }
 
 @layer base {

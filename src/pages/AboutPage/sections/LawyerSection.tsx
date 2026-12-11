@@ -2,61 +2,11 @@
 import { GraduationCap, Scale, Award } from 'lucide-react';
 import { twMerge } from 'tailwind-merge';
 
-// 🖼️ ASSETS IMPORT
-import lawyerImage from '../../../shared/assets/lawyer.png';
+// 📇 DATA IMPORT
+import { LAWYERS } from '../../../data/lawyerData';
 
 /* ===================================================================== */
 /* 🧩 LAWYERS PAGE - Attorney profiles and professional credentials */
-
-const LAWYERS = [
-    {
-        id: 1,
-        name: 'Atty. Miguel Santos',
-        position: 'Managing Partner',
-        image: lawyerImage,
-        description:
-            'Atty. Santos is dedicated to providing strategic legal counsel and effective representation to individuals and businesses. His approach emphasizes integrity, professionalism, and practical solutions to complex legal matters.',
-        education: ['Juris Doctor (J.D.)', 'Bachelor of Arts in Political Science'],
-        credentials: [
-            'Member of the Philippine Bar',
-            'Member of the Integrated Bar of the Philippines',
-        ],
-        practiceAreas: ['Corporate Law', 'Civil Litigation', 'Commercial Law', 'Contract Law'],
-    },
-    {
-        id: 2,
-        name: 'Atty. Isabella Reyes',
-        position: 'Senior Partner',
-        image: lawyerImage,
-        description:
-            'Atty. Reyes provides thoughtful and comprehensive legal guidance to clients navigating personal and professional legal concerns. She is committed to protecting her clients’ rights through careful analysis and dedicated representation.',
-        education: ['Juris Doctor (J.D.)', 'Bachelor of Science in Legal Management'],
-        credentials: [
-            'Member of the Philippine Bar',
-            'Member of the Integrated Bar of the Philippines',
-        ],
-        practiceAreas: ['Family Law', 'Labor Law', 'Civil Law', 'Estate Planning'],
-    },
-    {
-        id: 3,
-        name: 'Atty. Gabriel Mendoza',
-        position: 'Associate Lawyer',
-        image: lawyerImage,
-        description:
-            'Atty. Mendoza focuses on delivering accessible and responsive legal services. He approaches every legal matter with diligence, attention to detail, and a strong commitment to protecting the interests of his clients.',
-        education: ['Juris Doctor (J.D.)', 'Bachelor of Arts in Philosophy'],
-        credentials: [
-            'Member of the Philippine Bar',
-            'Member of the Integrated Bar of the Philippines',
-        ],
-        practiceAreas: [
-            'Criminal Law',
-            'Administrative Law',
-            'Real Estate Law',
-            'Legal Consultancy',
-        ],
-    },
-];
 
 interface Props {
     className?: string;
@@ -73,7 +23,7 @@ const Lawyers: React.FC<Props> = ({ className }) => {
         >
             {/* 🏷️ PAGE HEADER */}
             <div className="flex flex-col gap-5">
-                <span className="text-sm font-semibold tracking-[0.25em] text-[#B39565] uppercase">
+                <span className="text-sm font-semibold tracking-[0.25em] text-gold uppercase">
                     Meet Our Team
                 </span>
 
@@ -81,15 +31,15 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                     Our Lawyers
                 </h1>
 
-                <div className="h-px w-full bg-[#B39565]" />
+                <div className="h-px w-full bg-gold" />
 
-                <p className="max-w-5xl text-base leading-relaxed text-black/80 md:text-lg">
+                <p className="max-w-5xl text-base leading-relaxed text-charcoal/80 md:text-lg">
                     Meet our team of dedicated legal professionals committed to delivering
                     exceptional legal services through integrity, expertise, and a shared commitment
                     to justice.
                 </p>
 
-                <span className="text-sm text-black/60">
+                <span className="text-sm text-charcoal/60">
                     Sample profiles for demonstration purposes only.
                 </span>
             </div>
@@ -134,7 +84,7 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                                     {/* 🎨 GOLD IMAGE FRAME */}
                                     <div
                                         aria-hidden="true"
-                                        className="pointer-events-none absolute inset-3 border border-[#B39565]/70"
+                                        className="pointer-events-none absolute inset-3 border border-gold/70"
                                     />
                                 </div>
                             </div>
@@ -143,7 +93,7 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                             <div className="flex flex-col justify-center gap-6 px-2 py-4 lg:col-span-3">
                                 {/* 👤 NAME AND POSITION */}
                                 <div className="flex flex-col gap-2">
-                                    <span className="text-sm font-semibold tracking-[0.2em] text-[#B39565] uppercase">
+                                    <span className="text-sm font-semibold tracking-[0.2em] text-gold uppercase">
                                         {position}
                                     </span>
 
@@ -152,10 +102,10 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                                     </h2>
                                 </div>
 
-                                <div className="h-px w-full bg-[#B39565]" />
+                                <div className="h-px w-full bg-gold" />
 
                                 {/* 📄 PROFESSIONAL BIOGRAPHY */}
-                                <p className="text-justify text-base leading-relaxed text-black/80">
+                                <p className="text-justify text-base leading-relaxed text-charcoal/80">
                                     {description}
                                 </p>
 
@@ -165,7 +115,7 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                                         <GraduationCap
                                             aria-hidden="true"
                                             strokeWidth={1.5}
-                                            className="size-6 text-[#B39565]"
+                                            className="size-6 text-gold"
                                         />
 
                                         <h3 className="text-lg font-semibold text-primary">
@@ -173,7 +123,7 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                                         </h3>
                                     </div>
 
-                                    <ul className="ml-9 flex list-disc flex-col gap-2 text-sm leading-relaxed text-black/70 marker:text-[#B39565] md:text-base">
+                                    <ul className="ml-9 flex list-disc flex-col gap-2 text-sm leading-relaxed text-charcoal/70 marker:text-gold md:text-base">
                                         {education.map((item) => (
                                             <li key={item}>{item}</li>
                                         ))}
@@ -186,7 +136,7 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                                         <Award
                                             aria-hidden="true"
                                             strokeWidth={1.5}
-                                            className="size-6 text-[#B39565]"
+                                            className="size-6 text-gold"
                                         />
 
                                         <h3 className="text-lg font-semibold text-primary">
@@ -194,7 +144,7 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                                         </h3>
                                     </div>
 
-                                    <ul className="ml-9 flex list-disc flex-col gap-2 text-sm leading-relaxed text-black/70 marker:text-[#B39565] md:text-base">
+                                    <ul className="ml-9 flex list-disc flex-col gap-2 text-sm leading-relaxed text-charcoal/70 marker:text-gold md:text-base">
                                         {credentials.map((item) => (
                                             <li key={item}>{item}</li>
                                         ))}
@@ -207,7 +157,7 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                                         <Scale
                                             aria-hidden="true"
                                             strokeWidth={1.5}
-                                            className="size-6 text-[#B39565]"
+                                            className="size-6 text-gold"
                                         />
 
                                         <h3 className="text-lg font-semibold text-primary">
@@ -219,7 +169,7 @@ const Lawyers: React.FC<Props> = ({ className }) => {
                                         {practiceAreas.map((area) => (
                                             <span
                                                 key={area}
-                                                className="rounded-sm border border-[#B39565]/50 bg-[#B39565]/5 px-4 py-2 text-sm font-medium text-primary"
+                                                className="rounded-sm border border-gold/50 bg-gold/5 px-4 py-2 text-sm font-medium text-primary"
                                             >
                                                 {area}
                                             </span>

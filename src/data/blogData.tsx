@@ -1,7 +1,7 @@
 // 🖼️ ASSETS IMPORT
-import blogImage1 from '../assets/blog-1.png';
-import blogImage2 from '../assets/blog-2.png';
-import blogImage3 from '../assets/blog-3.png';
+import blogImage1 from '../shared/assets/blog-1.png';
+import blogImage2 from '../shared/assets/blog-2.png';
+import blogImage3 from '../shared/assets/blog-3.png';
 
 /* ===================================================================== */
 /* 📰 BLOG POSTS - Single source of truth for all blog articles */

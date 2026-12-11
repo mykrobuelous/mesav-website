@@ -5,7 +5,7 @@ import { twMerge } from 'tailwind-merge';
 import BlogCard from '../../../shared/components/BlogCard';
 
 // 📰 DATA IMPORT
-import { BLOG_POSTS } from '../../../shared/data/blogPosts';
+import { BLOG_POSTS } from '../../../data/blogData';
 
 /* ===================================================================== */
 /* 🧩 BLOG SECTION - List of all blog articles */
@@ -25,7 +25,7 @@ const BlogSection: React.FC<Props> = ({ className }) => {
         >
             {/* 🏷️ SECTION HEADER */}
             <div className="flex flex-col items-center gap-5 text-center">
-                <span className="text-sm font-semibold tracking-[0.25em] text-[#B39565] uppercase">
+                <span className="text-sm font-semibold tracking-[0.25em] text-gold uppercase">
                     Blog
                 </span>
 
@@ -33,7 +33,7 @@ const BlogSection: React.FC<Props> = ({ className }) => {
                     News & Updates
                 </h1>
 
-                <div className="h-px w-full bg-[#B39565]" />
+                <div className="h-px w-full bg-gold" />
 
                 <p className="max-w-5xl text-base leading-relaxed text-white/80 md:text-lg">
                     Stay informed with our latest legal insights, articles, developments, and

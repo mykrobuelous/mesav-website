@@ -6,7 +6,7 @@ import { twMerge } from 'tailwind-merge';
 import ArticleSection from './sections/ArticleSection';
 
 // 📰 DATA IMPORT
-import { getBlogPostBySlug } from '../../shared/data/blogPosts';
+import { getBlogPostBySlug } from '../../data/blogData';
 
 /* ===================================================================== */
 /*🧩 BLOG POST PAGE - Single blog article, selected by the URL slug*/
@@ -30,12 +30,12 @@ const BlogPostPage: React.FC<Props> = ({ className }) => {
                 <h1 className="text-3xl font-bold tracking-tight text-primary md:text-4xl">
                     Article Not Found
                 </h1>
-                <p className="text-base text-black/70">
+                <p className="text-base text-charcoal/70">
                     The article you are looking for does not exist or may have been moved.
                 </p>
                 <NavLink
                     to="/blog"
-                    className="border border-primary bg-primary px-9 py-3 text-sm font-semibold text-white uppercase transition-colors duration-300 hover:border-[#B39565] hover:bg-[#B39565] hover:text-primary"
+                    className="border border-primary bg-primary px-9 py-3 text-sm font-semibold text-white uppercase transition-colors duration-300 hover:border-gold hover:bg-gold hover:text-primary"
                 >
                     Back to Blog
                 </NavLink>

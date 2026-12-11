@@ -20,5 +20,5 @@
     @apply transition-transform duration-100 ease-out hover:scale-102;
 }
 @utility item-shadow {
-    box-shadow: 0px 3px 8px 3px rgba(0, 0, 0, 0.24);
+    box-shadow: 0px 3px 8px 3px var(--color-shadow);
 }

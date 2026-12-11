@@ -35,7 +35,7 @@ const AboutSection: React.FC<Props> = ({ className }) => {
             <div className="flex flex-col justify-center gap-6 px-4 py-6 lg:pr-12">
                 {/* 🏷️ SECTION TITLE */}
                 <div className="flex flex-col gap-4">
-                    <span className="text-sm font-semibold tracking-[0.25em] text-[#B39565] uppercase">
+                    <span className="text-sm font-semibold tracking-[0.25em] text-gold uppercase">
                         About Us
                     </span>
 
@@ -43,11 +43,11 @@ const AboutSection: React.FC<Props> = ({ className }) => {
                         Trusted Counsel, Personal Commitment
                     </h2>
 
-                    <div className="h-0.5 w-20 bg-[#B39565]" />
+                    <div className="h-0.5 w-20 bg-gold" />
                 </div>
 
                 {/* 📄 SECTION DESCRIPTION */}
-                <div className="flex flex-col gap-4 text-justify text-base leading-relaxed text-black/80">
+                <div className="flex flex-col gap-4 text-justify text-base leading-relaxed text-charcoal/80">
                     <p>
                         MESAV is a law firm dedicated to providing comprehensive legal services and
                         practical solutions to individuals, businesses, and organizations. Our
@@ -66,7 +66,7 @@ const AboutSection: React.FC<Props> = ({ className }) => {
                 {/* 🔗 LEARN MORE BUTTON */}
                 <NavLink
                     to="/about"
-                    className="w-fit border border-navy bg-navy px-9 py-3 text-sm font-semibold text-white uppercase transition-colors duration-300 hover:border-[#B39565] hover:bg-[#B39565] hover:text-navy"
+                    className="w-fit border border-navy bg-navy px-9 py-3 text-sm font-semibold text-white uppercase transition-colors duration-300 hover:border-gold hover:bg-gold hover:text-navy"
                 >
                     Learn More
                 </NavLink>
